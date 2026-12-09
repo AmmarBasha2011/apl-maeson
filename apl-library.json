@@ -1,20 +1,20 @@
 {
-  "name": "maeson",
-  "package": "maeson",
-  "version": "1.0.0",
-  "title": "مكتبة maeson — مكتبة maeson للغة APL للغة APL",
-  "description": "مكتبة maeson للغة APL. كلمات عربية للغة APL تلف حزمة maeson.",
-  "entry": "maeson_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "maeson"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "maeson"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-maeson"
+ "name": "maeson",
+ "package": "maeson",
+ "version": "1.0.0",
+ "title": "مكتبة maeson للغة APL",
+ "description": "مكتبة maeson للغة APL. كلمات عربية للغة APL تلف حزمة maeson.",
+ "entry": "maeson_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "maeson"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "maeson"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-maeson"
 }
