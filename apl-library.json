@@ -3,7 +3,7 @@
  "package": "maeson",
  "version": "1.0.0",
  "title": "مكتبة maeson للغة APL",
- "description": "مكتبة maeson للغة APL. كلمات عربية للغة APL تلف حزمة maeson.",
+ "description": "معالجة البيانات الجغرافية والسحابات النقطية بأسماء عربية: طبقات gistory وإدارتها.",
  "entry": "maeson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
